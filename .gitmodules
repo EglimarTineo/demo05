@@ -1,0 +1,4 @@
+[submodule "odoo19v"]
+	path = odoo19v
+	url = git@github.com:EglimarTineo/odoo-19v.git
+	branch = main
